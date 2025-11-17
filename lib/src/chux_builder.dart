@@ -56,9 +56,7 @@ class _ChuxBuilderState<T> extends State<ChuxBuilder<T>> {
     }
   }
 
-  void _onChunkDeleter (T oldValue) {
-    
-  }
+ 
 
   @override
   void didUpdateWidget(ChuxBuilder<T> oldWidget) {
